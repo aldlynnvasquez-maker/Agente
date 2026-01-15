@@ -1,0 +1,75 @@
+/* ======== RESET GENERAL ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ======== FONDO GENERAL DE LA APP ======== */
+body {
+  background-color: #0B1633; /* Azul oscuro del prototipo */
+  color: #FFFFFF;            /* Texto blanco */
+  min-height: 100vh;
+}
+
+/* ======== SCROLL PERSONALIZADO ======== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1633;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3BBF2C; /* Verde */
+  border-radius: 10px;
+}
+
+/* ======== SELECCIÓN DE TEXTO ======== */
+::selection {
+  background-color: #3BBF2C;
+  color: #0B1633;
+}
+
+/* ======== CLASES ÚTILES ======== */
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+}
+
+input,
+button {
+  font-family: inherit;
+}
+
+/* ======== EFECTO DE BOTÓN GENERAL ======== */
+.btn {
+  background-color: #3BBF2C;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.03);
+  background-color: #34a128;
+}
+
+/* ======== TITULOS ======== */
+h1, h2, h3 {
+  font-weight: bold;
+}

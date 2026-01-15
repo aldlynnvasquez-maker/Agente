@@ -1,0 +1,158 @@
+/* leccion-refuerzo.css - Versión final compacta y elegante */
+
+.leccion-refuerzo-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a0033, #330022);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.leccion-refuerzo-box {
+  background: rgba(255, 50, 100, 0.12);
+  border: 2px solid #ff3366;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 0 25px rgba(255, 51, 102, 0.25);
+}
+
+.leccion-refuerzo-title {
+  color: #ff3366;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  text-shadow: 0 0 8px rgba(255, 51, 102, 0.4);
+}
+
+.leccion-refuerzo-progress {
+  color: #ff99bb;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Video - tamaño perfecto y centrado */
+.video-refuerzo-wrapper {
+  margin: 15px auto;
+  max-width: 360px;
+  border: 3px solid #ff3366;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 0 18px rgba(255, 51, 102, 0.4);
+}
+
+.video-refuerzo {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Pregunta */
+.pregunta-refuerzo {
+  color: #ff6699;
+  font-size: 21px;
+  font-weight: bold;
+  margin: 20px 0 15px;
+}
+
+/* Grid de opciones - compacto */
+.opciones-refuerzo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* Botones - equilibrados y elegantes */
+.opcion-refuerzo-btn {
+  background: rgba(255, 51, 102, 0.25);
+  border: 2px solid #ff3366;
+  padding: 14px;
+  border-radius: 12px;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.opcion-refuerzo-btn:hover {
+  background: rgba(255, 51, 102, 0.45);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(255, 51, 102, 0.4);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .leccion-refuerzo-box {
+    padding: 20px;
+  }
+
+  .leccion-refuerzo-title {
+    font-size: 24px;
+  }
+
+  .pregunta-refuerzo {
+    font-size: 19px;
+  }
+
+  .video-refuerzo-wrapper {
+    max-width: 320px;
+  }
+
+  .opcion-refuerzo-btn {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .opciones-refuerzo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Feedback dinámico al responder */
+.feedback-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  z-index: 100;
+  animation: fadeOut 1.5s forwards;
+}
+
+.feedback-icon {
+  font-size: 120px;
+  font-weight: bold;
+  text-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+  animation: popIn 0.6s ease-out;
+}
+
+.feedback-overlay.correcto .feedback-icon {
+  color: #31ff75;
+}
+
+.feedback-overlay.incorrecto .feedback-icon {
+  color: #ff3366;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  70% { opacity: 1; }
+  100% { opacity: 0; }
+}

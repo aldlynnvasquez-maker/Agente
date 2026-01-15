@@ -1,0 +1,199 @@
+/* =============================== */
+/* CONTENEDOR PRINCIPAL */
+/* =============================== */
+.dashboard-container {
+  width: 100%;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #0f2747, #081526);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =============================== */
+/* CAJA CENTRAL */
+/* =============================== */
+.dashboard-box {
+  background: #0c203a;
+  border: 2px solid #31ff75;
+  border-radius: 18px;
+  padding: 36px;
+  width: 480px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 28px rgba(49, 255, 117, 0.35);
+  position: relative;
+}
+
+/* =============================== */
+/* AVATAR */
+/* =============================== */
+.dash-avatar {
+  width: 110px;
+  margin: 0 auto 18px;
+  display: block;
+  filter: drop-shadow(0 0 12px rgba(49, 255, 117, 0.6));
+  transition: transform 0.3s ease;
+}
+
+.dash-avatar:hover {
+  transform: scale(1.08);
+}
+
+/* =============================== */
+/* TÍTULOS */
+/* =============================== */
+.dash-title {
+  font-size: 2rem;
+  color: #31ff75;
+  margin-bottom: 8px;
+}
+
+.dash-subtitle {
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+  color: #bcd0e3;
+}
+
+/* =============================== */
+/* MENSAJES */
+/* =============================== */
+.dash-message {
+  font-size: 0.95rem;
+  color: #d4ffe9;
+  margin-bottom: 20px;
+}
+
+/* =============================== */
+/* LISTA DE SEÑAS */
+/* =============================== */
+.lista-senas {
+  text-align: left;
+  margin: 20px 0 25px;
+  padding-left: 20px;
+  color: #d4ffe9;
+}
+
+.lista-senas li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+/* =============================== */
+/* BOTÓN PRINCIPAL */
+/* =============================== */
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #31ff75, #00d975);
+  border: none;
+  border-radius: 14px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: #002b14;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 22px rgba(49, 255, 117, 0.6);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =============================== */
+/* RESPONSIVE */
+/* =============================== */
+@media (max-width: 520px) {
+  .dashboard-box {
+    width: 90%;
+    padding: 28px;
+  }
+
+  .dash-title {
+    font-size: 1.7rem;
+  }
+
+  .dash-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .dash-avatar {
+    width: 95px;
+  }
+}
+
+.plan-title {
+  margin-top: 24px;
+  margin-bottom: 12px;
+  color: #31ff75;
+}
+
+.plan-grid {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.plan-card {
+  background: #102a4d;
+  border: 1px solid #1f4d7a;
+  border-radius: 12px;
+  padding: 10px 14px;
+  min-width: 90px;
+  text-align: center;
+  color: #d6e6ff;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.4);
+}
+
+.plan-card strong {
+  display: block;
+  font-size: 0.95rem;
+  color: #31ff75;
+}
+
+.plan-card span {
+  font-size: 0.75rem;
+  opacity: 0.85;
+}
+
+/* =============================== */
+/* MÉTRICAS DEL AGENTE */
+/* =============================== */
+.meta-grid {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.meta-item {
+  flex: 1;
+  min-width: 130px;
+  background: rgba(0, 255, 133, 0.08);
+  border: 1px solid rgba(0, 255, 133, 0.35);
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+.meta-label {
+  display: block;
+  font-size: 0.75rem;
+  color: #9bf6c5;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.meta-value {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #00ff85;
+}
